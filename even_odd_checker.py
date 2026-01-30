@@ -1,8 +1,7 @@
-def check_even_odd(number):
-    if number % 2 == 0:
-        return "Even"
-    else:
-        return "Odd"
+num = int(input("Enter a number: "))
+if num % 2 == 0:
+    print(f"{num} is even")
+else:
+    print(f"{num} is odd")
 
-num = 7
-print(f"The number {num} is {check_even_odd(num)}")
+print("Check completed successfully") 
